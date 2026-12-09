@@ -177,5 +177,8 @@ Supervisor: Eng. Mohamed Kharboush · ITC · DEPI Round 5 · December 2026
 | `Hotel-Bookings-Analysis-Deck.pptx` | Final 15-slide presentation deck (editable) |
 | `Hotel-Bookings-Analysis-Deck.pdf` | The same deck as PDF |
 | `Dashboard-One-Page-Summary.jpg` | One-page summary of the whole report: the headline numbers, the revenue and cancellation breakdowns and the findings in one view |
-| `Speaking-Script-Judy-AR.docx` | Judy's Arabic speaking script for the presentation (editable) |
-| `Speaking-Script-Judy-AR.pdf` | The same script as PDF |
+| `Screenshots/01-Bookings-and-Revenue.jpg` | Report page: Hotel Bookings & Revenue Performance |
+| `Screenshots/02-Cancellation-Analysis.jpg` | Report page: Cancellation Analysis |
+| `Screenshots/03-Guest-and-Stay-Dynamics.jpg` | Report page: Guest & Stay Dynamics |
+| `Screenshots/04-Lead-Time-and-Pricing.jpg` | Report page: Lead Time & Pricing Dynamics |
+| `Screenshots/05-Country-Details-GBR.jpg` | Report page: Country Details - GBR |
