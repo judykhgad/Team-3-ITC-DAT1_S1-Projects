@@ -6,6 +6,8 @@ Supervised by **Eng. Mohamed Kharboush**. Presented 14 December 2026.
 
 A Power BI report built on **86,638 cleaned hotel bookings (2015–2017)** that answers one question per page: what we earn, what we cancel, who stays, how far ahead they book, and what we charge.
 
+![One-page summary](Dashboard-One-Page-Summary.jpg)
+
 ---
 
 ## The problem
@@ -64,6 +66,10 @@ The cleaned file (`bookings_clean.csv`) keeps the 32 source columns and adds six
 
 Seven many-to-one relationships (`FK_fact_date` … `FK_fact_deal`). Every key is `NOT NULL`, and every row count was validated against the clean table.
 
+![Hotel bookings star schema](Schema/Star-Schema.jpg)
+
+*Star schema: fact_bookings connected to its seven dimensions.*
+
 ---
 
 ## The report: six pages, one question each
@@ -73,18 +79,28 @@ The report file carries six page tabs: a cover, four analysis pages, and a drill
 **1 · Home.** Cover page: the project title with the ITC and DEPI logos.
 
 **2 · Bookings & Revenue Analysis.** *What do we earn, and where does it come from?*
+
+![Hotel Bookings & Revenue Performance](Screenshots/01-Bookings-and-Revenue.jpg)
 87K bookings, $34.5M revenue, 28% cancelled, 176K guests. Revenue peaks at $7.24M in August; Online TA leads at $22.3M, ahead of Offline TA/TO at $5.4M and Direct at $4.86M. City Hotel carries 53K bookings at 30% cancelled, Resort 34K at 24%. Top markets: Portugal 27K, United Kingdom 10K, France 9K. Filters: year, customer type, country search.
 
 **3 · Cancellation Analysis.** *What do we lose, and who cancels?*
+
+![Cancellation Analysis](Screenshots/02-Cancellation-Analysis.jpg)
 24K cancelled bookings, $11.5M of lost revenue, 28% cancellation rate. Non-refundable bookings cancel at 94.7%, no-deposit at 26.9%, refundable at 24.3%. The TA/TO channel accounts for $10.4M of the loss. Cancellations peak in August (3.6K) and are lowest in January (1.0K); room type A alone accounts for 14,664 cancellations and $5.4M.
 
 **4 · Guest & Stay Dynamics.** *Who stays, and how?*
+
+![Guest & Stay Dynamics](Screenshots/03-Guest-and-Stay-Dynamics.jpg)
 63K active bookings, 3.52 nights average stay, 2.03 guests per booking and $196 revenue per guest. 14.6% of bookings change room type, 3.6% are repeat guests, and transient guests cancel at 30.3%. Stays peak at 4.1 nights in July-August.
 
 **5 · Lead Time & Pricing Dynamics.** *How far ahead do they book, and what do we charge?*
+
+![Lead Time & Pricing Dynamics](Screenshots/04-Lead-Time-and-Pricing.jpg)
 80 days average lead time and an ADR of $107 ($109 revenue per night). 20.6% of bookings are made within 7 days and 34.5% more than 90 days ahead. Cancellation rate climbs from 8.5% for 0-7 days out to 39.8% at 180+ days: a 4.7x gap.
 
 **6 · Country Details.** *What does one country look like?* Right-click any country on the map to open its own page. Great Britain: 10K bookings, $4.7M revenue, 19% cancellation rate, ADR $98, average lead time 118 days. Portugal, the largest market: $9.08M revenue at a 36.4% cancellation rate.
+
+![Country Details - GBR](Screenshots/05-Country-Details-GBR.jpg)
 
 The hidden tooltip page reports cancellation rate and average lead time when you hover the map.
 
