@@ -190,7 +190,7 @@ Supervisor: Eng. Mohamed Kharboush · ITC · DEPI Round 5 · December 2026
 | `bookings_clean.csv` | The cleaned dataset: 86,638 bookings, 38 columns (the 32 source columns plus six derived ones) |
 | `Hotel-Bookings-Cleaning.sql` | T-SQL cleaning script: missing-value counts, duplicate detection, label checks, illogical rows, then the staged tables and validation queries |
 | `Hotel-Bookings-Modeling.sql` | T-SQL modelling script: builds `dim_date` and the other six dimensions, `fact_bookings`, and the seven foreign keys |
-| `Hotel-Bookings-Analysis-Deck.pptx` | Final 15-slide presentation deck (editable) |
+| `Hotel-Bookings-Analysis-Deck.pptx` | Final 32-slide presentation deck (editable) |
 | `Hotel-Bookings-Analysis-Deck.pdf` | The same deck as PDF |
 | `Dashboard-One-Page-Summary.jpg` | One-page summary of the whole report: the headline numbers, the revenue and cancellation breakdowns and the findings in one view |
 | `Screenshots/01-Bookings-and-Revenue.jpg` | Report page: Hotel Bookings & Revenue Performance |
