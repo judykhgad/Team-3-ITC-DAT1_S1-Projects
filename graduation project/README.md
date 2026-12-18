@@ -78,6 +78,8 @@ The report file carries six page tabs: a cover, four analysis pages, and a drill
 
 **1 · Home.** Cover page: the project title with the ITC and DEPI logos.
 
+![Report cover page](Screenshots/00-Report-Cover.jpg)
+
 **2 · Bookings & Revenue Analysis.** *What do we earn, and where does it come from?*
 
 ![Hotel Bookings & Revenue Performance](Screenshots/01-Bookings-and-Revenue.jpg)
@@ -103,6 +105,10 @@ The report file carries six page tabs: a cover, four analysis pages, and a drill
 ![Country Details - GBR](Screenshots/05-Country-Details-GBR.jpg)
 
 The hidden tooltip page reports cancellation rate and average lead time when you hover the map.
+
+**Hidden page · Tooltip.** The hidden tooltip page: hover a country on the map and it surfaces over the report, showing that country's cancellation rate, average lead time and bookings by month.
+
+![Tooltip](Screenshots/06-Tooltip.jpg)
 
 ---
 
