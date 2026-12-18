@@ -35,6 +35,8 @@ The idea: one report a hotel manager can filter, drill into and trust, instead o
 | Period | 2015 – 2017 |
 | Grain | one row per booking |
 
+Raw dataset: [Hotel Booking Demand on Kaggle](https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand) - the 119,390-row source file, which is not committed to this repo.
+
 The cleaned file (`bookings_clean.csv`) keeps the 32 source columns and adds six derived ones: `arrival_date`, `total_nights`, `total_guests`, `revenue`, `is_free_booking` and `room_changed`.
 
 **Cleaning path**
